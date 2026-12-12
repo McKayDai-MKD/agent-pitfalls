@@ -1,5 +1,7 @@
 # 一定会遇到，但没人提前讲的故障
 
+[![tests](https://github.com/McKayDai-MKD/agent-pitfalls/actions/workflows/tests.yml/badge.svg)](https://github.com/McKayDai-MKD/agent-pitfalls/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://github.com/McKayDai-MKD/agent-pitfalls/blob/main/pyproject.toml) [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://github.com/McKayDai-MKD/agent-pitfalls) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/McKayDai-MKD/agent-pitfalls/blob/main/LICENSE)
+
 约 400 行，零第三方依赖。
 
 这些不是"没设计好"，是**设计时根本不知道它们存在**。每条都写：什么现象、为什么会这样、怎么提前发现。
